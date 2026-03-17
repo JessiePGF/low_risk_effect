@@ -46,13 +46,16 @@ $$
   - $k^{q}$ is a normalizing constant, $k^{q} = 2/1^{'}_{n(q)} |z^{q} - \bar{z^{q}}|$
 
 - portfolio return  
+
 $$
 \begin{aligned}
 r^{L, q}_{t + 1} = r^{q'}_{t + 1} w^{q}_{L} \\
 r^{H, q}_{t + 1} = r^{q'}_{t + 1} w^{q}_{H}
 \end{aligned}
 $$
+
 - beta scaling  
+
 $$
 \begin{aligned}
 \beta^{L,q}_{t} = \beta^{q'}_{t} w^{q}_{L} \\
