@@ -52,7 +52,6 @@ r^{L, q}_{t + 1} = r^{q^{'}}_{t + 1} w^{q}_{L} \\\\
 r^{H, q}_{t + 1} = r^{q^{'}}_{t + 1} w^{q}_{H}
 \end{aligned}
 $$
-
 - beta scaling  
 $$
 \begin{aligned}
@@ -62,7 +61,6 @@ r^{BAC(q)}_{t + 1} = \frac{1}{\beta^{L,q}_{t}} (r^{L,q}_{t + 1} - r^{f}) - \frac
 r^{BAC}_{t + 1} = \frac{1}{5} \sum^{5}_{q=1} r^{BAC(q)}_{t + 1}
 \end{aligned}
 $$
-
 **BAV**
 - BAV is constructed similarly to BAC, only stocks are first sorted into quintiles based on correlation instead of volatility
 
