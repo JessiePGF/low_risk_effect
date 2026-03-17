@@ -16,8 +16,12 @@ This project replicates the Betting Against Correlation (BAC) and Betting Agains
 - Rolling correlation (5-year window, 3-day overlapping returns)
 
 ### 2. Beta
-- $\hat{\beta}_{i}^{TS} = \hat{\rho}_{i, m} \frac{\hat{\sigma}_{i}}{\hat{\sigma}_{m}}$
-- $\hat{\beta}_{i} = w_{i} \hat{\beta}_{i}^{TS} + (1 - w_{i}) \beta^{XS}$
+$$
+\begin{aligned}
+\hat{\beta}_{i}^{TS} = \hat{\rho}_{i, m} \frac{\hat{\sigma}_{i}}{\hat{\sigma}_{m}} \\\\
+\hat{\beta}_{i} = w_{i} \hat{\beta}_{i}^{TS} + (1 - w_{i}) \beta^{XS}
+\end{aligned}
+$$
 - TS: beta estimated for each stock using its time series of returns
 - XS: the cross-sectional mean beta
 - shrinkage factor $wi = 0.6$ and cross-sectional mean $\beta^{XS} = 1$
@@ -42,14 +46,22 @@ This project replicates the Betting Against Correlation (BAC) and Betting Agains
   - $k^{q}$ is a normalizing constant, $k^{q} = 2/1^{'}_{n(q)} |z^{q} - \bar{z^{q}}|$
 
 - portfolio return
-  - $r^{L, q}_{t + 1} = r^{q^{'}}_{t + 1} w^{q}_{L}$
-  - $r^{H, q}_{t + 1} = r^{q^{'}}_{t + 1} w^{q}_{H}$
+$$
+\begin{aligned}
+r^{L, q}_{t + 1} = r^{q^{'}}_{t + 1} w^{q}_{L} \\\\
+r^{H, q}_{t + 1} = r^{q^{'}}_{t + 1} w^{q}_{H}
+\end{aligned}
+$$
 
 - beta scaling
-  - $\beta^{L,q}_{t} = \beta^{q^{'}}_{t} w^{q}_{L}$
-  - $\beta^{H,q}_{t} = \beta^{q^{'}}_{t} w^{q}_{H}$
-  - $r^{BAC(q)}_{t + 1} = \frac{1}{\beta^{L,q}_{t}} (r^{L,q}_{t + 1} - r^{f}) - \frac{1}{\beta^{H,q}_{t}} (r^{H,q}_{t + 1} - r^{f})$
-  - $r^{BAC}_{t + 1} = \frac{1}{5} \sum^{5}_{q=1} r^{BAC(q)}_{t + 1}$
+$$
+\begin{aligned}
+\beta^{L,q}_{t} = \beta^{q^{'}}_{t} w^{q}_{L} \\\\
+\beta^{H,q}_{t} = \beta^{q^{'}}_{t} w^{q}_{H} \\\\
+r^{BAC(q)}_{t + 1} = \frac{1}{\beta^{L,q}_{t}} (r^{L,q}_{t + 1} - r^{f}) - \frac{1}{\beta^{H,q}_{t}} (r^{H,q}_{t + 1} - r^{f}) \\\\
+r^{BAC}_{t + 1} = \frac{1}{5} \sum^{5}_{q=1} r^{BAC(q)}_{t + 1}
+\end{aligned}
+$$
 
 **BAV**
 - BAV is constructed similarly to BAC, only stocks are first sorted into quintiles based on correlation instead of volatility
