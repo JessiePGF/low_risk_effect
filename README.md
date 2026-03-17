@@ -48,16 +48,16 @@ $$
 - portfolio return  
 $$
 \begin{aligned}
-r^{L, q}_{t + 1} = r^{q'}_{t + 1} w^{q}_{L} \\\\
+r^{L, q}_{t + 1} = r^{q'}_{t + 1} w^{q}_{L} \\
 r^{H, q}_{t + 1} = r^{q'}_{t + 1} w^{q}_{H}
 \end{aligned}
 $$
 - beta scaling  
 $$
 \begin{aligned}
-\beta^{L,q}_{t} = \beta^{q'}_{t} w^{q}_{L} \\\\
-\beta^{H,q}_{t} = \beta^{q'}_{t} w^{q}_{H} \\\\
-r^{BAC(q)}_{t + 1} = \frac{1}{\beta^{L,q}_{t}} (r^{L,q}_{t + 1} - r^{f}) - \frac{1}{\beta^{H,q}_{t}} (r^{H,q}_{t + 1} - r^{f}) \\\\
+\beta^{L,q}_{t} = \beta^{q'}_{t} w^{q}_{L} \\
+\beta^{H,q}_{t} = \beta^{q'}_{t} w^{q}_{H} \\
+r^{BAC(q)}_{t + 1} = \frac{1}{\beta^{L,q}_{t}} (r^{L,q}_{t + 1} - r^{f}) - \frac{1}{\beta^{H,q}_{t}} (r^{H,q}_{t + 1} - r^{f}) \\
 r^{BAC}_{t + 1} = \frac{1}{5} \sum^{5}_{q=1} r^{BAC(q)}_{t + 1}
 \end{aligned}
 $$
